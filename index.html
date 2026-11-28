@@ -328,17 +328,13 @@
                         alt="Aktibo"></a>
                 <img src="https://img.shields.io/badge/Hizkuntza-Euskara-red?style=for-the-badge" alt="Euskara">
             </div>
-
-            <a href="MOODLE_COURSE_LINK_HERE" class="btn-moodle">
-                🎓 Acceder al Curso de Formación (Moodle)
-            </a>
         </header>
 
         <h2 class="section-title">🚀 Ikuspegi Orokorra</h2>
         <div style="font-size: 1.2rem; max-width: 1600px; margin-bottom: 5rem; color: var(--text-dim);">
-            Gordailu honek SCLF ekosistemako modulu bakoitza era independentean kudeatzea ahalbidetzen du <b>Git
-                Submodules</b> teknologia erabiliz. Horrela, proiektu bakoitzak bere bizitza propioa du, baina hub
-            honetatik sistemaren ikuspegi global bat eta integrazio osoa mantentzen da, <b
+            Gordailu hau SCLF ekosistemaren sarrera-puntua da. Modulu bakoitza bere biltegi independentean
+            garatzen da, monorepo eta submodulurik gabe. Horrela, proiektu bakoitzak bere bizitza propioa du, eta
+            hub honetatik sistemaren ikuspegi global bat eskaintzen da, <b
                 style="color: var(--text-main);">Tknika</b> branding estandarrekin lerrokatuta.
         </div>
 
@@ -348,7 +344,7 @@
             <div class="card">
                 <h3>🤖 Produktuak</h3>
                 <ul>
-                    <li><a href="https://github.com/Tknika-SCLF/SCLF_Gripper">🦾 SCLF Gripper</a><span>Aktuatzaileen eta
+                    <li><a href="https://github.com/Tknika-SCLF/sclf-gripper">🦾 SCLF Gripper</a><span>Aktuatzaileen eta
                             matxarda robotikoen kontrola.</span></li>
                     <li><a href="https://github.com/Tknika-SCLF/sclf-drone">🛸 SCLF Drone</a><span>Tripulatu gabeko
                             aire-sistemak.</span></li>
@@ -356,9 +352,7 @@
                             hanka
                             dituen plataforma robotikoa.</span></li>
                     <li><a href="https://github.com/Tknika-SCLF/sclf-mechanical-design">📐 Diseinu Mekanikoa</a><span>3D
-                            ereduak eta planoen dokumentazioa.</span>
-                        <a href="GOOGLE_DRIVE_LINK_HERE" class="btn-download">📂 Descargar Planos (STEP/PDF)</a>
-                    </li>
+                            ereduak eta planoen dokumentazioa.</span></li>
                 </ul>
             </div>
 
@@ -392,8 +386,6 @@
                     <li><a href="https://github.com/Tknika-SCLF/sclf-tknika-project-hub">🏠 Project
                             Hub</a><span>Tknikako
                             koordinazio zentroa.</span></li>
-                    <li><a href="MOODLE_COURSE_LINK_HERE" style="border-bottom-color: #009688; color: #009688;">🎓
-                            Formación Moodle</a><span>Certificación y cursos detallados.</span></li>
                 </ul>
             </div>
 
@@ -410,9 +402,12 @@
         </div>
 
         <h2 class="section-title">📥 Konfigurazioa</h2>
-        <p>Ekosistema osoa lokalean izateko, erabili komando hau:</p>
+        <p>Klonatu behar dituzun moduluak bakarrik, bakoitza bere biltegitik:</p>
         <div class="config-box">
-            git clone --recursive https://github.com/Tknika-SCLF/SCLF-Meta-Workspace.git
+            mkdir SCLF<br>
+            cd SCLF<br>
+            git clone git@github.com:Tknika-SCLF/sclf-drone.git<br>
+            git clone git@github.com:Tknika-SCLF/sclf-gripper.git
         </div>
 
         <div class="footer">
