@@ -19,6 +19,8 @@ despliegue de ese merge terminó correctamente.
   Valorar una única fuente desde la que generar el resto.
 - **Diferencia entre la web y los READMEs**: `index.html` enlaza
   `sclf-mechanical-design` y los READMEs no. Decidir cuál es la lista correcta.
+  (Que `sclf-quality` y `sclf-templates` estén solo en los READMEs es
+  intencionado, ver bitácora.)
 - **Comprobación automática de enlaces rotos** en las pull requests: no existe.
 - **Insignias de la cabecera** (`img.shields.io`): no se pudieron comprobar en la
   sesión del 2026-11-28; revisar en la web publicada.
@@ -38,3 +40,6 @@ despliegue de ese merge terminó correctamente.
   - Corregido el enlace del Gripper a `sclf-gripper`.
 - Decisión: mejor no mostrar un bloque que mostrarlo vacío o con un enlace roto;
   se reponen cuando haya contenido real.
+- Retirada de `index.html` la caja «Kalitatea» (enlaces a `sclf-quality` y
+  `sclf-templates`). Decisión: se quita solo de la web; los READMEs mantienen
+  la sección de estándares.
